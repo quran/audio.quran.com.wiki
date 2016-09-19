@@ -1,2 +1,5 @@
-![](http://imgur.com/yEBHlH7)
-![](http://imgur.com/a/czRC0.jpg)
+## Landing Page
+![](http://imgur.com/PZC6Zz6.jpg)
+
+## Qari Page
+![](http://imgur.com/yEBHlH7.jpg)
